@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MyRank</title>
+    <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+<div class="popup">
+    <header class="popup__header">
+        <div class="popup__brand">
+            <img class="popup__logo" src="logo.png" alt="MyRank logo" />
+            <div class="popup__title-group">
+                <h1>MyRank</h1>
+                <p>See your LinkedIn Games rankings in one place.</p>
+            </div>
+        </div>
+        <a
+                class="popup__header-link"
+                href="https://www.linkedin.com/in/noam-mirlas"
+                target="_blank"
+                rel="noopener noreferrer"
+        >
+            Curious about the developer’s results? Let’s connect :)
+        </a>
+    </header>
+
+    <main class="popup__main">
+        <button id="get-rankings-btn" class="primary-btn">Get Rankings</button>
+
+        <section class="results">
+            <h2>Results</h2>
+
+            <div id="results-loading" class="results-loading hidden">
+                <div class="vintage-spinner"></div>
+                <p class="results-loading__text">Fetching today’s results...</p>
+            </div>
+
+            <div id="results-container" class="results__container">
+                <p class="placeholder">No results yet.</p>
+            </div>
+        </section>
+    </main>
+</div>
+
+<script src="popup.js"></script>
+</body>
+</html>

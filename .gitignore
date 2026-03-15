@@ -1,0 +1,7 @@
+.idea/
+
+.DS_Store
+Thumbs.db
+
+*.crx
+*.pem

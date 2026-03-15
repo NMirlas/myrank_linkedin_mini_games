@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "MyRank – LinkedIn Mini Games",
+  "version": "0.1.0",
+  "description": "View your LinkedIn Games results across Crossclimb, Pinpoint, Queens, Tango, Zip, and Mini Sudoku in one popup.",
+  "icons": {
+    "16": "logo.png",
+    "32": "logo.png",
+    "48": "logo.png",
+    "128": "logo.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "MyRank",
+    "default_icon": {
+      "16": "logo.png",
+      "32": "logo.png",
+      "48": "logo.png",
+      "128": "logo.png"
+    }
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "permissions": ["tabs", "scripting"],
+  "host_permissions": [
+    "https://www.linkedin.com/*"
+  ]
+}
